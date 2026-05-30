@@ -1,0 +1,2413 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d71a94982e20cb72c054bce5dde234b6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d71a94982e20cb72c054bce5dde234b6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d71a94982e20cb72c054bce5dde234b6 = L.map(
+                "map_d71a94982e20cb72c054bce5dde234b6",
+                {
+                    center: [38.222805, -96.90036],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_73ce994731977b51b3bcfbbc888e86d9 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_73ce994731977b51b3bcfbbc888e86d9.addTo(map_d71a94982e20cb72c054bce5dde234b6);
+        
+    
+            var marker_cluster_36b6dfe7194b1f62a1bce4423540497c = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_f0ef4260d2a566dcc54d6147636a4c92 = L.circleMarker(
+                [45.58047, -122.54358],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4118a5d871a90ebef25ae30565ee5909 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cd9e7eb03145f8c270953e906cdd591 = $(`<div id="html_9cd9e7eb03145f8c270953e906cdd591" style="width: 100.0%; height: 100.0%;">I-205 N, Portland, OR<br>Accidents: 71<br>Avg Severity: 2.03</div>`)[0];
+                popup_4118a5d871a90ebef25ae30565ee5909.setContent(html_9cd9e7eb03145f8c270953e906cdd591);
+            
+        
+
+        circle_marker_f0ef4260d2a566dcc54d6147636a4c92.bindPopup(popup_4118a5d871a90ebef25ae30565ee5909)
+        ;
+
+        
+    
+    
+            var circle_marker_ef722ee919b40d8bd1e9c093863dafaf = L.circleMarker(
+                [40.85306, -73.96011],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_58952a4bc32965981eb67f2abf53f5a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a15a7370042b43c6e4392d1438303838 = $(`<div id="html_a15a7370042b43c6e4392d1438303838" style="width: 100.0%; height: 100.0%;">I-95 N, Fort Lee, NJ<br>Accidents: 69<br>Avg Severity: 2.23</div>`)[0];
+                popup_58952a4bc32965981eb67f2abf53f5a3.setContent(html_a15a7370042b43c6e4392d1438303838);
+            
+        
+
+        circle_marker_ef722ee919b40d8bd1e9c093863dafaf.bindPopup(popup_58952a4bc32965981eb67f2abf53f5a3)
+        ;
+
+        
+    
+    
+            var circle_marker_84a82541c3e615e505f8ef02a5814553 = L.circleMarker(
+                [46.23506, -123.87196000000002],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.464788732394366, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_41d585523c6e147ea277b00af8816aca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c996f2fdfaeb436f5cd9e745b184b0fb = $(`<div id="html_c996f2fdfaeb436f5cd9e745b184b0fb" style="width: 100.0%; height: 100.0%;">Astoria-Megler Brg, Naselle, WA<br>Accidents: 53<br>Avg Severity: 2.00</div>`)[0];
+                popup_41d585523c6e147ea277b00af8816aca.setContent(html_c996f2fdfaeb436f5cd9e745b184b0fb);
+            
+        
+
+        circle_marker_84a82541c3e615e505f8ef02a5814553.bindPopup(popup_41d585523c6e147ea277b00af8816aca)
+        ;
+
+        
+    
+    
+            var circle_marker_995809c3aaa609283e8e3a1bb6e02ffb = L.circleMarker(
+                [41.79733, -71.40356],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.76056338028169, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e31661183e4761452496b75aba8605a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d571c404e0529a94ff040fe34acbe3b = $(`<div id="html_2d571c404e0529a94ff040fe34acbe3b" style="width: 100.0%; height: 100.0%;">I-95 N, Providence, RI<br>Accidents: 48<br>Avg Severity: 2.19</div>`)[0];
+                popup_e31661183e4761452496b75aba8605a5.setContent(html_2d571c404e0529a94ff040fe34acbe3b);
+            
+        
+
+        circle_marker_995809c3aaa609283e8e3a1bb6e02ffb.bindPopup(popup_e31661183e4761452496b75aba8605a5)
+        ;
+
+        
+    
+    
+            var circle_marker_88aca4396624630cd6b3583544a0a745 = L.circleMarker(
+                [39.885439, -104.98767],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.338028169014084, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_763275a5f4988aad6e4d88dce04b72e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b7cc50804051a6bb21ff033760bba71 = $(`<div id="html_2b7cc50804051a6bb21ff033760bba71" style="width: 100.0%; height: 100.0%;">E 104th Ave, Denver, CO<br>Accidents: 45<br>Avg Severity: 3.00</div>`)[0];
+                popup_763275a5f4988aad6e4d88dce04b72e8.setContent(html_2b7cc50804051a6bb21ff033760bba71);
+            
+        
+
+        circle_marker_88aca4396624630cd6b3583544a0a745.bindPopup(popup_763275a5f4988aad6e4d88dce04b72e8)
+        ;
+
+        
+    
+    
+            var circle_marker_c649414870cfe11c9d7ceeff26069677 = L.circleMarker(
+                [33.97867, -118.07803],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.492957746478874, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e07e7693d09d52aa3547ebf15b0ac6aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d1e384a3bf38ed7d06b070430f971c5 = $(`<div id="html_4d1e384a3bf38ed7d06b070430f971c5" style="width: 100.0%; height: 100.0%;">I-605 S, Whittier, CA<br>Accidents: 39<br>Avg Severity: 2.10</div>`)[0];
+                popup_e07e7693d09d52aa3547ebf15b0ac6aa.setContent(html_4d1e384a3bf38ed7d06b070430f971c5);
+            
+        
+
+        circle_marker_c649414870cfe11c9d7ceeff26069677.bindPopup(popup_e07e7693d09d52aa3547ebf15b0ac6aa)
+        ;
+
+        
+    
+    
+            var circle_marker_4b940d706c9f422be87c6793ae52baf0 = L.circleMarker(
+                [39.900221, -104.988178],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.647887323943662, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_6ccc4058c25a50ecf128bb5831e48ca2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e0f5050c14b28a8d059b8c0f67443b4 = $(`<div id="html_3e0f5050c14b28a8d059b8c0f67443b4" style="width: 100.0%; height: 100.0%;">I-25 S, Denver, CO<br>Accidents: 33<br>Avg Severity: 3.00</div>`)[0];
+                popup_6ccc4058c25a50ecf128bb5831e48ca2.setContent(html_3e0f5050c14b28a8d059b8c0f67443b4);
+            
+        
+
+        circle_marker_4b940d706c9f422be87c6793ae52baf0.bindPopup(popup_6ccc4058c25a50ecf128bb5831e48ca2)
+        ;
+
+        
+    
+    
+            var circle_marker_bf1329a5d66e93b8f4107857d500f52c = L.circleMarker(
+                [40.57400300000001, -111.89999],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.647887323943662, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_d905f792092e3f90c23c7a6ea6866781 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_248c65caa0e313f9e16e40216d7f6e49 = $(`<div id="html_248c65caa0e313f9e16e40216d7f6e49" style="width: 100.0%; height: 100.0%;">I-15 N, Sandy, UT<br>Accidents: 33<br>Avg Severity: 2.00</div>`)[0];
+                popup_d905f792092e3f90c23c7a6ea6866781.setContent(html_248c65caa0e313f9e16e40216d7f6e49);
+            
+        
+
+        circle_marker_bf1329a5d66e93b8f4107857d500f52c.bindPopup(popup_d905f792092e3f90c23c7a6ea6866781)
+        ;
+
+        
+    
+    
+            var circle_marker_c7326fa84dcef15672b9ff48cf5fcb4b = L.circleMarker(
+                [40.71815, -111.89508],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.507042253521127, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_bf99a916296acba5a3c2f243cd68c7eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25ecbade38e153ba48edc405eeadbf2d = $(`<div id="html_25ecbade38e153ba48edc405eeadbf2d" style="width: 100.0%; height: 100.0%;">I-80 E, Salt Lake City, UT<br>Accidents: 32<br>Avg Severity: 2.06</div>`)[0];
+                popup_bf99a916296acba5a3c2f243cd68c7eb.setContent(html_25ecbade38e153ba48edc405eeadbf2d);
+            
+        
+
+        circle_marker_c7326fa84dcef15672b9ff48cf5fcb4b.bindPopup(popup_bf99a916296acba5a3c2f243cd68c7eb)
+        ;
+
+        
+    
+    
+            var circle_marker_d334c0bb52a736270ba8bf59c21a02a7 = L.circleMarker(
+                [45.14549, -122.88658999999998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.507042253521127, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ab8339243e7601ae499f0d3061d42ab4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c96fbb086096e3a7e5ff4bda59888c2 = $(`<div id="html_1c96fbb086096e3a7e5ff4bda59888c2" style="width: 100.0%; height: 100.0%;">Pacific Highway 1 S, Woodburn, OR<br>Accidents: 32<br>Avg Severity: 2.03</div>`)[0];
+                popup_ab8339243e7601ae499f0d3061d42ab4.setContent(html_1c96fbb086096e3a7e5ff4bda59888c2);
+            
+        
+
+        circle_marker_d334c0bb52a736270ba8bf59c21a02a7.bindPopup(popup_ab8339243e7601ae499f0d3061d42ab4)
+        ;
+
+        
+    
+    
+            var circle_marker_974101fb11daa0491cb1469fae885575 = L.circleMarker(
+                [39.630035, -104.905278],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.507042253521127, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_af2b301666aaca516220379e8f6fb2b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b0269c2c216e5eec2b5f13c127da924 = $(`<div id="html_1b0269c2c216e5eec2b5f13c127da924" style="width: 100.0%; height: 100.0%;">I-25 S, Denver, CO<br>Accidents: 32<br>Avg Severity: 3.00</div>`)[0];
+                popup_af2b301666aaca516220379e8f6fb2b0.setContent(html_1b0269c2c216e5eec2b5f13c127da924);
+            
+        
+
+        circle_marker_974101fb11daa0491cb1469fae885575.bindPopup(popup_af2b301666aaca516220379e8f6fb2b0)
+        ;
+
+        
+    
+    
+            var circle_marker_ea30ecbd454be4e0cee71bca051da557 = L.circleMarker(
+                [40.73493300000001, -111.90457],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.366197183098591, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_bb4a3c1b4e5ffee22c1deab9e10d444a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ccfa5f1f18921a3544ecce19a3ce6fb9 = $(`<div id="html_ccfa5f1f18921a3544ecce19a3ce6fb9" style="width: 100.0%; height: 100.0%;">I-15 N, Salt Lake City, UT<br>Accidents: 31<br>Avg Severity: 2.00</div>`)[0];
+                popup_bb4a3c1b4e5ffee22c1deab9e10d444a.setContent(html_ccfa5f1f18921a3544ecce19a3ce6fb9);
+            
+        
+
+        circle_marker_ea30ecbd454be4e0cee71bca051da557.bindPopup(popup_bb4a3c1b4e5ffee22c1deab9e10d444a)
+        ;
+
+        
+    
+    
+            var circle_marker_2f1534447ef105dc8943254edbd49dae = L.circleMarker(
+                [40.42845, -111.88805],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.366197183098591, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_947ccd659b0c1bbb05aa84b8bde7e460 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfbe87076029312588287076d2c642e3 = $(`<div id="html_dfbe87076029312588287076d2c642e3" style="width: 100.0%; height: 100.0%;">US-89 S, Lehi, UT<br>Accidents: 31<br>Avg Severity: 2.03</div>`)[0];
+                popup_947ccd659b0c1bbb05aa84b8bde7e460.setContent(html_dfbe87076029312588287076d2c642e3);
+            
+        
+
+        circle_marker_2f1534447ef105dc8943254edbd49dae.bindPopup(popup_947ccd659b0c1bbb05aa84b8bde7e460)
+        ;
+
+        
+    
+    
+            var circle_marker_809d4fa1ce49d777d302686dd4b8c79f = L.circleMarker(
+                [26.16219, -80.16230999999998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.225352112676056, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_74cef016a416b858f0cc17874e78f087 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03ff71bedd2b5837cf9278a8d408f6b2 = $(`<div id="html_03ff71bedd2b5837cf9278a8d408f6b2" style="width: 100.0%; height: 100.0%;">I-95 N, Fort Lauderdale, FL<br>Accidents: 30<br>Avg Severity: 2.50</div>`)[0];
+                popup_74cef016a416b858f0cc17874e78f087.setContent(html_03ff71bedd2b5837cf9278a8d408f6b2);
+            
+        
+
+        circle_marker_809d4fa1ce49d777d302686dd4b8c79f.bindPopup(popup_74cef016a416b858f0cc17874e78f087)
+        ;
+
+        
+    
+    
+            var circle_marker_21c282e79171367da6e264f799debf56 = L.circleMarker(
+                [40.84005, -73.92905999999998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.084507042253521, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4e7d061f9ba178f18a1b5c243c6439c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b53f8fe0fdacbb630e625e53b3c0a25 = $(`<div id="html_5b53f8fe0fdacbb630e625e53b3c0a25" style="width: 100.0%; height: 100.0%;">Major Deegan Expy N, Bronx, NY<br>Accidents: 29<br>Avg Severity: 2.17</div>`)[0];
+                popup_4e7d061f9ba178f18a1b5c243c6439c8.setContent(html_5b53f8fe0fdacbb630e625e53b3c0a25);
+            
+        
+
+        circle_marker_21c282e79171367da6e264f799debf56.bindPopup(popup_4e7d061f9ba178f18a1b5c243c6439c8)
+        ;
+
+        
+    
+    
+            var circle_marker_3b6dde9a658ba783226f644c7493a51f = L.circleMarker(
+                [25.97053, -80.16575999999998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.084507042253521, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_5fe1c5f2015fccf658e4dc694de9b0d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0acb2e74693f87037b720534b5da2af9 = $(`<div id="html_0acb2e74693f87037b720534b5da2af9" style="width: 100.0%; height: 100.0%;">I-95 S, Miami, FL<br>Accidents: 29<br>Avg Severity: 2.48</div>`)[0];
+                popup_5fe1c5f2015fccf658e4dc694de9b0d7.setContent(html_0acb2e74693f87037b720534b5da2af9);
+            
+        
+
+        circle_marker_3b6dde9a658ba783226f644c7493a51f.bindPopup(popup_5fe1c5f2015fccf658e4dc694de9b0d7)
+        ;
+
+        
+    
+    
+            var circle_marker_94a2b9719339ee80d69991e5fc69ff85 = L.circleMarker(
+                [45.51549, -122.69966],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.943661971830986, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_c24be4cb146ff0c3497d574641e0f8f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_275d0452f6261a79d6483db6b2301bf8 = $(`<div id="html_275d0452f6261a79d6483db6b2301bf8" style="width: 100.0%; height: 100.0%;">US-26 E, Portland, OR<br>Accidents: 28<br>Avg Severity: 2.07</div>`)[0];
+                popup_c24be4cb146ff0c3497d574641e0f8f2.setContent(html_275d0452f6261a79d6483db6b2301bf8);
+            
+        
+
+        circle_marker_94a2b9719339ee80d69991e5fc69ff85.bindPopup(popup_c24be4cb146ff0c3497d574641e0f8f2)
+        ;
+
+        
+    
+    
+            var circle_marker_7631697434d037f39cb8670af4912f20 = L.circleMarker(
+                [41.72711, -87.62476],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.80281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_85b0c04d1bfe35b47c85c9794f224fee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea2511ce39899313c7d6d0ce4e52a3da = $(`<div id="html_ea2511ce39899313c7d6d0ce4e52a3da" style="width: 100.0%; height: 100.0%;">Dan Ryan Expy S, Chicago, IL<br>Accidents: 27<br>Avg Severity: 2.78</div>`)[0];
+                popup_85b0c04d1bfe35b47c85c9794f224fee.setContent(html_ea2511ce39899313c7d6d0ce4e52a3da);
+            
+        
+
+        circle_marker_7631697434d037f39cb8670af4912f20.bindPopup(popup_85b0c04d1bfe35b47c85c9794f224fee)
+        ;
+
+        
+    
+    
+            var circle_marker_b04828a2247dee827fe5e211b2315dae = L.circleMarker(
+                [40.706971, -111.90363],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.80281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e0093a9afcb08e381869aecfc94001b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62eb838e26ba5371342e790c1ea9b369 = $(`<div id="html_62eb838e26ba5371342e790c1ea9b369" style="width: 100.0%; height: 100.0%;">I-15 N, Salt Lake City, UT<br>Accidents: 27<br>Avg Severity: 2.00</div>`)[0];
+                popup_e0093a9afcb08e381869aecfc94001b3.setContent(html_62eb838e26ba5371342e790c1ea9b369);
+            
+        
+
+        circle_marker_b04828a2247dee827fe5e211b2315dae.bindPopup(popup_e0093a9afcb08e381869aecfc94001b3)
+        ;
+
+        
+    
+    
+            var circle_marker_9929173ebf36293a7bc0ce1c455f6d13 = L.circleMarker(
+                [40.85002, -73.94399],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.80281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_56edc99d23036343ce6c556f6efb826c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_057fc5b37039bd9ffc6e7520f3c7b17c = $(`<div id="html_057fc5b37039bd9ffc6e7520f3c7b17c" style="width: 100.0%; height: 100.0%;">George Washington Brg, New York, NY<br>Accidents: 27<br>Avg Severity: 2.48</div>`)[0];
+                popup_56edc99d23036343ce6c556f6efb826c.setContent(html_057fc5b37039bd9ffc6e7520f3c7b17c);
+            
+        
+
+        circle_marker_9929173ebf36293a7bc0ce1c455f6d13.bindPopup(popup_56edc99d23036343ce6c556f6efb826c)
+        ;
+
+        
+    
+    
+            var circle_marker_aa87711a77d28fd14db442b6bf3bae8f = L.circleMarker(
+                [40.72009, -111.90364],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_1e19f7a474122a9cac2108651f1d324c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92770134d69283087a3f894aa4d45104 = $(`<div id="html_92770134d69283087a3f894aa4d45104" style="width: 100.0%; height: 100.0%;">I-80 W, Salt Lake City, UT<br>Accidents: 26<br>Avg Severity: 2.00</div>`)[0];
+                popup_1e19f7a474122a9cac2108651f1d324c.setContent(html_92770134d69283087a3f894aa4d45104);
+            
+        
+
+        circle_marker_aa87711a77d28fd14db442b6bf3bae8f.bindPopup(popup_1e19f7a474122a9cac2108651f1d324c)
+        ;
+
+        
+    
+    
+            var circle_marker_e8368060af098191c087b4b63ee3ab29 = L.circleMarker(
+                [40.71834000000001, -111.88826],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_b23bb248b9fda94692bca12683dae80e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84ea612ef90f5694f80ab0f231683f4b = $(`<div id="html_84ea612ef90f5694f80ab0f231683f4b" style="width: 100.0%; height: 100.0%;">S State St, Salt Lake City, UT<br>Accidents: 26<br>Avg Severity: 2.08</div>`)[0];
+                popup_b23bb248b9fda94692bca12683dae80e.setContent(html_84ea612ef90f5694f80ab0f231683f4b);
+            
+        
+
+        circle_marker_e8368060af098191c087b4b63ee3ab29.bindPopup(popup_b23bb248b9fda94692bca12683dae80e)
+        ;
+
+        
+    
+    
+            var circle_marker_6dacf18e335cfc319f3c9eb38af4c731 = L.circleMarker(
+                [32.92459, -96.78684],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_545cdfbd71424352cc36b60939ef3f8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fd9e51742e0e4cf129cc1f6694c8d1f = $(`<div id="html_5fd9e51742e0e4cf129cc1f6694c8d1f" style="width: 100.0%; height: 100.0%;">LBJ Fwy E, Dallas, TX<br>Accidents: 26<br>Avg Severity: 2.58</div>`)[0];
+                popup_545cdfbd71424352cc36b60939ef3f8d.setContent(html_5fd9e51742e0e4cf129cc1f6694c8d1f);
+            
+        
+
+        circle_marker_6dacf18e335cfc319f3c9eb38af4c731.bindPopup(popup_545cdfbd71424352cc36b60939ef3f8d)
+        ;
+
+        
+    
+    
+            var circle_marker_ea2d2bb3cf86ffe973534ab16aa5814d = L.circleMarker(
+                [40.534703, -111.892351],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_da9298bb08f52275ef388ec40215411f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_43493afc4b33ee8e2f2abea02c6fc4be = $(`<div id="html_43493afc4b33ee8e2f2abea02c6fc4be" style="width: 100.0%; height: 100.0%;">I-15 N, Draper, UT<br>Accidents: 26<br>Avg Severity: 2.00</div>`)[0];
+                popup_da9298bb08f52275ef388ec40215411f.setContent(html_43493afc4b33ee8e2f2abea02c6fc4be);
+            
+        
+
+        circle_marker_ea2d2bb3cf86ffe973534ab16aa5814d.bindPopup(popup_da9298bb08f52275ef388ec40215411f)
+        ;
+
+        
+    
+    
+            var circle_marker_7c91acbf0332930a512efe2faef346bf = L.circleMarker(
+                [45.37542, -122.75555],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_57e6eafa4950b00f6a5b92b5ca350a51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de206e968973ac990e011f84f46a9819 = $(`<div id="html_de206e968973ac990e011f84f46a9819" style="width: 100.0%; height: 100.0%;">SW Sagert St, Tualatin, OR<br>Accidents: 26<br>Avg Severity: 2.04</div>`)[0];
+                popup_57e6eafa4950b00f6a5b92b5ca350a51.setContent(html_de206e968973ac990e011f84f46a9819);
+            
+        
+
+        circle_marker_7c91acbf0332930a512efe2faef346bf.bindPopup(popup_57e6eafa4950b00f6a5b92b5ca350a51)
+        ;
+
+        
+    
+    
+            var circle_marker_af79a67148930b9f37e0ae65ef10c46c = L.circleMarker(
+                [40.75327, -74.21083],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_04f8666947f8cea23b343f12504cc85e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f9ff5e9572757dc7b41517c0a01fe0e = $(`<div id="html_0f9ff5e9572757dc7b41517c0a01fe0e" style="width: 100.0%; height: 100.0%;">Garden State Pkwy N, East Orange, NJ<br>Accidents: 26<br>Avg Severity: 2.23</div>`)[0];
+                popup_04f8666947f8cea23b343f12504cc85e.setContent(html_0f9ff5e9572757dc7b41517c0a01fe0e);
+            
+        
+
+        circle_marker_af79a67148930b9f37e0ae65ef10c46c.bindPopup(popup_04f8666947f8cea23b343f12504cc85e)
+        ;
+
+        
+    
+    
+            var circle_marker_c585381ffc5a3b3923e463ea6436c7c4 = L.circleMarker(
+                [40.85333, -73.96133],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ea2ef1569ca1a13af4653ea14398ec3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fc34c124a3f88a52d494da1802d05e8 = $(`<div id="html_1fc34c124a3f88a52d494da1802d05e8" style="width: 100.0%; height: 100.0%;">US-1 S, Fort Lee, NJ<br>Accidents: 26<br>Avg Severity: 2.04</div>`)[0];
+                popup_ea2ef1569ca1a13af4653ea14398ec3c.setContent(html_1fc34c124a3f88a52d494da1802d05e8);
+            
+        
+
+        circle_marker_c585381ffc5a3b3923e463ea6436c7c4.bindPopup(popup_ea2ef1569ca1a13af4653ea14398ec3c)
+        ;
+
+        
+    
+    
+            var circle_marker_b3d70d51c6c3e20e47a82cfc0ebbfe97 = L.circleMarker(
+                [33.70345, -84.16691],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_af12498d6560e8ef40971269e44299e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2679e3e37b8b69cb389b69286f446371 = $(`<div id="html_2679e3e37b8b69cb389b69286f446371" style="width: 100.0%; height: 100.0%;">GA-402 W, Lithonia, GA<br>Accidents: 26<br>Avg Severity: 2.58</div>`)[0];
+                popup_af12498d6560e8ef40971269e44299e2.setContent(html_2679e3e37b8b69cb389b69286f446371);
+            
+        
+
+        circle_marker_b3d70d51c6c3e20e47a82cfc0ebbfe97.bindPopup(popup_af12498d6560e8ef40971269e44299e2)
+        ;
+
+        
+    
+    
+            var circle_marker_1017cf9c079ef74316a7dfd8cf66080c = L.circleMarker(
+                [41.81413, -71.3671],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.661971830985916, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e381f0e4197f12f548f91191936c90da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47243b50b0e898497a73340bec22006a = $(`<div id="html_47243b50b0e898497a73340bec22006a" style="width: 100.0%; height: 100.0%;">US-6 W, East Providence, RI<br>Accidents: 26<br>Avg Severity: 2.12</div>`)[0];
+                popup_e381f0e4197f12f548f91191936c90da.setContent(html_47243b50b0e898497a73340bec22006a);
+            
+        
+
+        circle_marker_1017cf9c079ef74316a7dfd8cf66080c.bindPopup(popup_e381f0e4197f12f548f91191936c90da)
+        ;
+
+        
+    
+    
+            var circle_marker_ae878a1f5d4539959c57125909d08eb2 = L.circleMarker(
+                [25.92184, -80.21123],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_27e2440fa771591f9f8c5ad4fdf14454 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a61fd6428db0a0a2995e4296ea56e474 = $(`<div id="html_a61fd6428db0a0a2995e4296ea56e474" style="width: 100.0%; height: 100.0%;">I-95 S, Miami, FL<br>Accidents: 25<br>Avg Severity: 2.76</div>`)[0];
+                popup_27e2440fa771591f9f8c5ad4fdf14454.setContent(html_a61fd6428db0a0a2995e4296ea56e474);
+            
+        
+
+        circle_marker_ae878a1f5d4539959c57125909d08eb2.bindPopup(popup_27e2440fa771591f9f8c5ad4fdf14454)
+        ;
+
+        
+    
+    
+            var circle_marker_6c0278f44cba478fe418da773e4855c4 = L.circleMarker(
+                [40.611329, -111.90618],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_358170a06873303a2411c84d1bf8631d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3363104999c4065bb5b3cd1da12a2155 = $(`<div id="html_3363104999c4065bb5b3cd1da12a2155" style="width: 100.0%; height: 100.0%;">I-15 S, Midvale, UT<br>Accidents: 25<br>Avg Severity: 2.00</div>`)[0];
+                popup_358170a06873303a2411c84d1bf8631d.setContent(html_3363104999c4065bb5b3cd1da12a2155);
+            
+        
+
+        circle_marker_6c0278f44cba478fe418da773e4855c4.bindPopup(popup_358170a06873303a2411c84d1bf8631d)
+        ;
+
+        
+    
+    
+            var circle_marker_540bc76fb216ea01142942335ba5c1cf = L.circleMarker(
+                [33.719120000000004, -84.39681],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_421cb24e6db5753af1d0d14bfddef404 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ada90d5eaea4895a9b88febe08f66867 = $(`<div id="html_ada90d5eaea4895a9b88febe08f66867" style="width: 100.0%; height: 100.0%;">I-75 N, Atlanta, GA<br>Accidents: 25<br>Avg Severity: 2.36</div>`)[0];
+                popup_421cb24e6db5753af1d0d14bfddef404.setContent(html_ada90d5eaea4895a9b88febe08f66867);
+            
+        
+
+        circle_marker_540bc76fb216ea01142942335ba5c1cf.bindPopup(popup_421cb24e6db5753af1d0d14bfddef404)
+        ;
+
+        
+    
+    
+            var circle_marker_4d1767775e60e2478c1ff4d3d6e0ca78 = L.circleMarker(
+                [25.89509, -80.20942],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_c0f163cba5d592ac4e9eb1c1ddfbec46 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea6582712aa5b5364c394994ec8fd386 = $(`<div id="html_ea6582712aa5b5364c394994ec8fd386" style="width: 100.0%; height: 100.0%;">I-95 N, Miami, FL<br>Accidents: 25<br>Avg Severity: 2.32</div>`)[0];
+                popup_c0f163cba5d592ac4e9eb1c1ddfbec46.setContent(html_ea6582712aa5b5364c394994ec8fd386);
+            
+        
+
+        circle_marker_4d1767775e60e2478c1ff4d3d6e0ca78.bindPopup(popup_c0f163cba5d592ac4e9eb1c1ddfbec46)
+        ;
+
+        
+    
+    
+            var circle_marker_7a2445be7f17b262477a980427ff3b6b = L.circleMarker(
+                [45.6128, -122.67823],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ebc18ba6935ce0a1e9c28e80003ffc31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00251e881739427445cebabd9fe63a59 = $(`<div id="html_00251e881739427445cebabd9fe63a59" style="width: 100.0%; height: 100.0%;">I-5 N, Portland, OR<br>Accidents: 25<br>Avg Severity: 2.00</div>`)[0];
+                popup_ebc18ba6935ce0a1e9c28e80003ffc31.setContent(html_00251e881739427445cebabd9fe63a59);
+            
+        
+
+        circle_marker_7a2445be7f17b262477a980427ff3b6b.bindPopup(popup_ebc18ba6935ce0a1e9c28e80003ffc31)
+        ;
+
+        
+    
+    
+            var circle_marker_db0333e2e16fdac0c8a5580e51c56763 = L.circleMarker(
+                [38.99189000000001, -76.37109],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_bb2bbc9c320e98c5df4844544f2b0c5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9922b845bbc1e458b86fd0ac6589700f = $(`<div id="html_9922b845bbc1e458b86fd0ac6589700f" style="width: 100.0%; height: 100.0%;">William Preston Lane Jr Memorial Brg, District 4 Kent Island, MD<br>Accidents: 25<br>Avg Severity: 2.44</div>`)[0];
+                popup_bb2bbc9c320e98c5df4844544f2b0c5e.setContent(html_9922b845bbc1e458b86fd0ac6589700f);
+            
+        
+
+        circle_marker_db0333e2e16fdac0c8a5580e51c56763.bindPopup(popup_bb2bbc9c320e98c5df4844544f2b0c5e)
+        ;
+
+        
+    
+    
+            var circle_marker_fdbef54f46cfe954408c581af4d4ab73 = L.circleMarker(
+                [33.766090000000005, -84.49851],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_b3e1127ba84d29933ab6d54b7520a93d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ac8cb4dd518bbd7f5e4888a17f61571 = $(`<div id="html_6ac8cb4dd518bbd7f5e4888a17f61571" style="width: 100.0%; height: 100.0%;">GA-402 E, Atlanta, GA<br>Accidents: 25<br>Avg Severity: 2.60</div>`)[0];
+                popup_b3e1127ba84d29933ab6d54b7520a93d.setContent(html_6ac8cb4dd518bbd7f5e4888a17f61571);
+            
+        
+
+        circle_marker_fdbef54f46cfe954408c581af4d4ab73.bindPopup(popup_b3e1127ba84d29933ab6d54b7520a93d)
+        ;
+
+        
+    
+    
+            var circle_marker_0476e807a175c4de75071f73ec65c2c8 = L.circleMarker(
+                [32.92455, -96.78246],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e20ebc9fdca8cc5d282565a1ead74614 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b96172b8b41ea27bf5b5b3d719b65088 = $(`<div id="html_b96172b8b41ea27bf5b5b3d719b65088" style="width: 100.0%; height: 100.0%;">I-635 W, Dallas, TX<br>Accidents: 25<br>Avg Severity: 2.76</div>`)[0];
+                popup_e20ebc9fdca8cc5d282565a1ead74614.setContent(html_b96172b8b41ea27bf5b5b3d719b65088);
+            
+        
+
+        circle_marker_0476e807a175c4de75071f73ec65c2c8.bindPopup(popup_e20ebc9fdca8cc5d282565a1ead74614)
+        ;
+
+        
+    
+    
+            var circle_marker_0687b349492fa1860560c3292c042221 = L.circleMarker(
+                [45.5075, -122.72064],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.52112676056338, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_610ba2e49db3f2d4e869b527ef82d53b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9f15766226e1645b5dc8e430dcf664b = $(`<div id="html_f9f15766226e1645b5dc8e430dcf664b" style="width: 100.0%; height: 100.0%;">US-26 E, Portland, OR<br>Accidents: 25<br>Avg Severity: 2.12</div>`)[0];
+                popup_610ba2e49db3f2d4e869b527ef82d53b.setContent(html_f9f15766226e1645b5dc8e430dcf664b);
+            
+        
+
+        circle_marker_0687b349492fa1860560c3292c042221.bindPopup(popup_610ba2e49db3f2d4e869b527ef82d53b)
+        ;
+
+        
+    
+    
+            var circle_marker_cf39e0c490a77aeb4fc534afcf568d95 = L.circleMarker(
+                [36.96764, -76.51171],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4058c0e9344288b8eee32ac93d9a8314 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25dd135a15f75f6079fea296b1b6fe1f = $(`<div id="html_25dd135a15f75f6079fea296b1b6fe1f" style="width: 100.0%; height: 100.0%;">Carrollton Blvd, Carrollton, VA<br>Accidents: 24<br>Avg Severity: 2.04</div>`)[0];
+                popup_4058c0e9344288b8eee32ac93d9a8314.setContent(html_25dd135a15f75f6079fea296b1b6fe1f);
+            
+        
+
+        circle_marker_cf39e0c490a77aeb4fc534afcf568d95.bindPopup(popup_4058c0e9344288b8eee32ac93d9a8314)
+        ;
+
+        
+    
+    
+            var circle_marker_24d4b6742859b3883e787dbe330bffd8 = L.circleMarker(
+                [41.66267, -87.59124],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_902588491e18fef9081d2d1a000bad5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aca06e3b5fdd6535e1ce571d0693589 = $(`<div id="html_1aca06e3b5fdd6535e1ce571d0693589" style="width: 100.0%; height: 100.0%;">I-94 E, Chicago, IL<br>Accidents: 24<br>Avg Severity: 2.75</div>`)[0];
+                popup_902588491e18fef9081d2d1a000bad5c.setContent(html_1aca06e3b5fdd6535e1ce571d0693589);
+            
+        
+
+        circle_marker_24d4b6742859b3883e787dbe330bffd8.bindPopup(popup_902588491e18fef9081d2d1a000bad5c)
+        ;
+
+        
+    
+    
+            var circle_marker_537a4e82912e611890fc200ff2463c95 = L.circleMarker(
+                [39.77841, -104.91289],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_fd3206ff61a7f55f65a49dfa981e38bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3355d65c29f0f04928ad42c8e2323b1 = $(`<div id="html_f3355d65c29f0f04928ad42c8e2323b1" style="width: 100.0%; height: 100.0%;">I-70 W, Denver, CO<br>Accidents: 24<br>Avg Severity: 3.00</div>`)[0];
+                popup_fd3206ff61a7f55f65a49dfa981e38bb.setContent(html_f3355d65c29f0f04928ad42c8e2323b1);
+            
+        
+
+        circle_marker_537a4e82912e611890fc200ff2463c95.bindPopup(popup_fd3206ff61a7f55f65a49dfa981e38bb)
+        ;
+
+        
+    
+    
+            var circle_marker_437d3744af8c920eb0343564874640ac = L.circleMarker(
+                [41.83242, -71.41703000000003],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_9c03f8c306d7ab2eb24536cbf2800665 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3593905c2dfae89ea2026904b9d037fc = $(`<div id="html_3593905c2dfae89ea2026904b9d037fc" style="width: 100.0%; height: 100.0%;">I-95 N, Providence, RI<br>Accidents: 24<br>Avg Severity: 2.25</div>`)[0];
+                popup_9c03f8c306d7ab2eb24536cbf2800665.setContent(html_3593905c2dfae89ea2026904b9d037fc);
+            
+        
+
+        circle_marker_437d3744af8c920eb0343564874640ac.bindPopup(popup_9c03f8c306d7ab2eb24536cbf2800665)
+        ;
+
+        
+    
+    
+            var circle_marker_b3189c0b323f4fae26224d42a8123f4b = L.circleMarker(
+                [40.71816, -111.87594],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_286382a91baaa5d8864d39f758fa503b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d704dd8a74e641da10def87d3281d49 = $(`<div id="html_1d704dd8a74e641da10def87d3281d49" style="width: 100.0%; height: 100.0%;">I-80 E, Salt Lake City, UT<br>Accidents: 24<br>Avg Severity: 2.00</div>`)[0];
+                popup_286382a91baaa5d8864d39f758fa503b.setContent(html_1d704dd8a74e641da10def87d3281d49);
+            
+        
+
+        circle_marker_b3189c0b323f4fae26224d42a8123f4b.bindPopup(popup_286382a91baaa5d8864d39f758fa503b)
+        ;
+
+        
+    
+    
+            var circle_marker_f5868981e96a35ba73f264ecc358621d = L.circleMarker(
+                [26.08325, -80.17908],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_a9f9dbe909e5702a4688dd88cfa06553 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_340e32a5bf9b3c8d0f30e2c3b370a8e7 = $(`<div id="html_340e32a5bf9b3c8d0f30e2c3b370a8e7" style="width: 100.0%; height: 100.0%;">I-595 E, Fort Lauderdale, FL<br>Accidents: 24<br>Avg Severity: 2.38</div>`)[0];
+                popup_a9f9dbe909e5702a4688dd88cfa06553.setContent(html_340e32a5bf9b3c8d0f30e2c3b370a8e7);
+            
+        
+
+        circle_marker_f5868981e96a35ba73f264ecc358621d.bindPopup(popup_a9f9dbe909e5702a4688dd88cfa06553)
+        ;
+
+        
+    
+    
+            var circle_marker_70b07ddb8587bf2be7f25b0f75949c8c = L.circleMarker(
+                [32.898509999999995, -96.71481],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_0bc0bd1631504dea8660cf4db354e4b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f52c958ade9b8886bd73a65f0f1f96eb = $(`<div id="html_f52c958ade9b8886bd73a65f0f1f96eb" style="width: 100.0%; height: 100.0%;">I-635 W, Dallas, TX<br>Accidents: 24<br>Avg Severity: 2.67</div>`)[0];
+                popup_0bc0bd1631504dea8660cf4db354e4b6.setContent(html_f52c958ade9b8886bd73a65f0f1f96eb);
+            
+        
+
+        circle_marker_70b07ddb8587bf2be7f25b0f75949c8c.bindPopup(popup_0bc0bd1631504dea8660cf4db354e4b6)
+        ;
+
+        
+    
+    
+            var circle_marker_4e94a93586573865e94182e9345658da = L.circleMarker(
+                [40.73929, -111.90454],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_1ae56b1baaa28b4839be76da6830eef6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df39cad34ea622c5991c18bda3479ab5 = $(`<div id="html_df39cad34ea622c5991c18bda3479ab5" style="width: 100.0%; height: 100.0%;">I-80 E, Salt Lake City, UT<br>Accidents: 24<br>Avg Severity: 2.00</div>`)[0];
+                popup_1ae56b1baaa28b4839be76da6830eef6.setContent(html_df39cad34ea622c5991c18bda3479ab5);
+            
+        
+
+        circle_marker_4e94a93586573865e94182e9345658da.bindPopup(popup_1ae56b1baaa28b4839be76da6830eef6)
+        ;
+
+        
+    
+    
+            var circle_marker_42d0719849d21be926db57ff38122146 = L.circleMarker(
+                [37.57371, -122.26222],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.380281690140845, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4e7e26c3441981c09e39353b66932c57 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_280675bd197fe9bd01eb5bc3fe92d576 = $(`<div id="html_280675bd197fe9bd01eb5bc3fe92d576" style="width: 100.0%; height: 100.0%;">CA-92 E, San Mateo, CA<br>Accidents: 24<br>Avg Severity: 2.17</div>`)[0];
+                popup_4e7e26c3441981c09e39353b66932c57.setContent(html_280675bd197fe9bd01eb5bc3fe92d576);
+            
+        
+
+        circle_marker_42d0719849d21be926db57ff38122146.bindPopup(popup_4e7e26c3441981c09e39353b66932c57)
+        ;
+
+        
+    
+    
+            var circle_marker_67ab4149e75646c63db2c76175c86181 = L.circleMarker(
+                [39.856301, -104.987278],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_6e5e92f7c3bdd6dd1379a39ff822c0f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ed99a788ff04f79b33ca9eb8b4ce666 = $(`<div id="html_2ed99a788ff04f79b33ca9eb8b4ce666" style="width: 100.0%; height: 100.0%;">W 88th Ave, Denver, CO<br>Accidents: 23<br>Avg Severity: 3.00</div>`)[0];
+                popup_6e5e92f7c3bdd6dd1379a39ff822c0f0.setContent(html_2ed99a788ff04f79b33ca9eb8b4ce666);
+            
+        
+
+        circle_marker_67ab4149e75646c63db2c76175c86181.bindPopup(popup_6e5e92f7c3bdd6dd1379a39ff822c0f0)
+        ;
+
+        
+    
+    
+            var circle_marker_7bafc3eb58af1a062eae7f4bcc9c5db1 = L.circleMarker(
+                [25.78084, -80.19989],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_13dfa6c9e4cd9543e7a5ff9003306392 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d561941ff8d53a1322a447ae5af1153 = $(`<div id="html_7d561941ff8d53a1322a447ae5af1153" style="width: 100.0%; height: 100.0%;">I-95 N, Miami, FL<br>Accidents: 23<br>Avg Severity: 2.96</div>`)[0];
+                popup_13dfa6c9e4cd9543e7a5ff9003306392.setContent(html_7d561941ff8d53a1322a447ae5af1153);
+            
+        
+
+        circle_marker_7bafc3eb58af1a062eae7f4bcc9c5db1.bindPopup(popup_13dfa6c9e4cd9543e7a5ff9003306392)
+        ;
+
+        
+    
+    
+            var circle_marker_2c1d0b28f36d30ec616521bbefbfba1f = L.circleMarker(
+                [27.95593, -82.46595],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_3558908484b4bfb3913c2f4fd90827f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c48fe97269a5859749fdd4c71e6b8c6c = $(`<div id="html_c48fe97269a5859749fdd4c71e6b8c6c" style="width: 100.0%; height: 100.0%;">I-275 N, Tampa, FL<br>Accidents: 23<br>Avg Severity: 2.39</div>`)[0];
+                popup_3558908484b4bfb3913c2f4fd90827f9.setContent(html_c48fe97269a5859749fdd4c71e6b8c6c);
+            
+        
+
+        circle_marker_2c1d0b28f36d30ec616521bbefbfba1f.bindPopup(popup_3558908484b4bfb3913c2f4fd90827f9)
+        ;
+
+        
+    
+    
+            var circle_marker_78d03c443b43cc8b701fc2e5147d4dc0 = L.circleMarker(
+                [41.86597, -87.64442],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_10103197250e2163e8fe719b55e7e09e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7be61154d178f6df99e3440570e0217e = $(`<div id="html_7be61154d178f6df99e3440570e0217e" style="width: 100.0%; height: 100.0%;">I-94 W, Chicago, IL<br>Accidents: 23<br>Avg Severity: 2.87</div>`)[0];
+                popup_10103197250e2163e8fe719b55e7e09e.setContent(html_7be61154d178f6df99e3440570e0217e);
+            
+        
+
+        circle_marker_78d03c443b43cc8b701fc2e5147d4dc0.bindPopup(popup_10103197250e2163e8fe719b55e7e09e)
+        ;
+
+        
+    
+    
+            var circle_marker_a80f00623302ad6ff7c185b790e6f7c3 = L.circleMarker(
+                [42.47603, -83.11779],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_a903d0bf644bd9f18bee9f312875c5ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ed0e9d7d32083cd5e1283fb7cfbeb73 = $(`<div id="html_7ed0e9d7d32083cd5e1283fb7cfbeb73" style="width: 100.0%; height: 100.0%;">I-696 E, Royal Oak, MI<br>Accidents: 23<br>Avg Severity: 2.39</div>`)[0];
+                popup_a903d0bf644bd9f18bee9f312875c5ed.setContent(html_7ed0e9d7d32083cd5e1283fb7cfbeb73);
+            
+        
+
+        circle_marker_a80f00623302ad6ff7c185b790e6f7c3.bindPopup(popup_a903d0bf644bd9f18bee9f312875c5ed)
+        ;
+
+        
+    
+    
+            var circle_marker_7d148dbbce9c77659f9675e482991681 = L.circleMarker(
+                [44.826618, -123.014782],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_27632d8a96481d97388ae339a5d9d68a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83562d5a17d9916f45471463f7a84acc = $(`<div id="html_83562d5a17d9916f45471463f7a84acc" style="width: 100.0%; height: 100.0%;">Pacific Highway 1 S, Salem, OR<br>Accidents: 23<br>Avg Severity: 2.04</div>`)[0];
+                popup_27632d8a96481d97388ae339a5d9d68a.setContent(html_83562d5a17d9916f45471463f7a84acc);
+            
+        
+
+        circle_marker_7d148dbbce9c77659f9675e482991681.bindPopup(popup_27632d8a96481d97388ae339a5d9d68a)
+        ;
+
+        
+    
+    
+            var circle_marker_8860f3cc4aeed9d7786ea97d149ae4ba = L.circleMarker(
+                [40.69429, -111.90261],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_884c5d408120038b119ae60c28777c0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ec35c7e5e50edf452e810288f1ab870 = $(`<div id="html_5ec35c7e5e50edf452e810288f1ab870" style="width: 100.0%; height: 100.0%;">I-15 S, Salt Lake City, UT<br>Accidents: 23<br>Avg Severity: 2.00</div>`)[0];
+                popup_884c5d408120038b119ae60c28777c0e.setContent(html_5ec35c7e5e50edf452e810288f1ab870);
+            
+        
+
+        circle_marker_8860f3cc4aeed9d7786ea97d149ae4ba.bindPopup(popup_884c5d408120038b119ae60c28777c0e)
+        ;
+
+        
+    
+    
+            var circle_marker_7859ff0199e4a3d1e67ae9397a800fb2 = L.circleMarker(
+                [37.80811, -122.36719],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.23943661971831, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_3c0a266c4773ec7c6deb36b6eaf3dd6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c77a3fd5af2005febf5005b0658f5cd = $(`<div id="html_6c77a3fd5af2005febf5005b0658f5cd" style="width: 100.0%; height: 100.0%;">I-80 W, San Francisco, CA<br>Accidents: 23<br>Avg Severity: 2.13</div>`)[0];
+                popup_3c0a266c4773ec7c6deb36b6eaf3dd6e.setContent(html_6c77a3fd5af2005febf5005b0658f5cd);
+            
+        
+
+        circle_marker_7859ff0199e4a3d1e67ae9397a800fb2.bindPopup(popup_3c0a266c4773ec7c6deb36b6eaf3dd6e)
+        ;
+
+        
+    
+    
+            var circle_marker_4feeab8662a1b53675059794ad50f57f = L.circleMarker(
+                [47.62991, -122.32711],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_8794706d76208ac525595ac6c2a81fa8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_808ba2d51ddb16ffba17b8903aa4ff52 = $(`<div id="html_808ba2d51ddb16ffba17b8903aa4ff52" style="width: 100.0%; height: 100.0%;">I-5 S, Seattle, WA<br>Accidents: 22<br>Avg Severity: 2.32</div>`)[0];
+                popup_8794706d76208ac525595ac6c2a81fa8.setContent(html_808ba2d51ddb16ffba17b8903aa4ff52);
+            
+        
+
+        circle_marker_4feeab8662a1b53675059794ad50f57f.bindPopup(popup_8794706d76208ac525595ac6c2a81fa8)
+        ;
+
+        
+    
+    
+            var circle_marker_837a6c4d88abe98722f8c40af8ab1f17 = L.circleMarker(
+                [32.9252, -96.78807],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_d533dafd7b9cdaf8f5688461873035e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_931e1f6f63be68ee5084f4cdeb0819cc = $(`<div id="html_931e1f6f63be68ee5084f4cdeb0819cc" style="width: 100.0%; height: 100.0%;">I-635 W, Dallas, TX<br>Accidents: 22<br>Avg Severity: 2.59</div>`)[0];
+                popup_d533dafd7b9cdaf8f5688461873035e2.setContent(html_931e1f6f63be68ee5084f4cdeb0819cc);
+            
+        
+
+        circle_marker_837a6c4d88abe98722f8c40af8ab1f17.bindPopup(popup_d533dafd7b9cdaf8f5688461873035e2)
+        ;
+
+        
+    
+    
+            var circle_marker_b25f5a5e49e0d0409047004e3435c75e = L.circleMarker(
+                [45.507258, -122.718953],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4c6142222489b97fcd26317ca6e47e9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2a452c59d11ce317c5dde180cb000af = $(`<div id="html_a2a452c59d11ce317c5dde180cb000af" style="width: 100.0%; height: 100.0%;">SW Canyon Rd, Portland, OR<br>Accidents: 22<br>Avg Severity: 2.09</div>`)[0];
+                popup_4c6142222489b97fcd26317ca6e47e9e.setContent(html_a2a452c59d11ce317c5dde180cb000af);
+            
+        
+
+        circle_marker_b25f5a5e49e0d0409047004e3435c75e.bindPopup(popup_4c6142222489b97fcd26317ca6e47e9e)
+        ;
+
+        
+    
+    
+            var circle_marker_44746e6386881ccb0bd4b15cbc1b3cb9 = L.circleMarker(
+                [25.90354, -80.21027],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_03cc0fc04c7a4b46f9378a17e7c14ec4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89cff25bd4bd66f44cfa2fc8a2a60041 = $(`<div id="html_89cff25bd4bd66f44cfa2fc8a2a60041" style="width: 100.0%; height: 100.0%;">I-95 S, Miami, FL<br>Accidents: 22<br>Avg Severity: 2.32</div>`)[0];
+                popup_03cc0fc04c7a4b46f9378a17e7c14ec4.setContent(html_89cff25bd4bd66f44cfa2fc8a2a60041);
+            
+        
+
+        circle_marker_44746e6386881ccb0bd4b15cbc1b3cb9.bindPopup(popup_03cc0fc04c7a4b46f9378a17e7c14ec4)
+        ;
+
+        
+    
+    
+            var circle_marker_e7e0bee3550ada33ad4d4650e39145ae = L.circleMarker(
+                [28.66436, -81.38871999999998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ef08e7cb7d521ab7df281d24b6777769 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e465fbd9d865111a2766ab5a3699000b = $(`<div id="html_e465fbd9d865111a2766ab5a3699000b" style="width: 100.0%; height: 100.0%;">I-4 W, Altamonte Springs, FL<br>Accidents: 22<br>Avg Severity: 2.27</div>`)[0];
+                popup_ef08e7cb7d521ab7df281d24b6777769.setContent(html_e465fbd9d865111a2766ab5a3699000b);
+            
+        
+
+        circle_marker_e7e0bee3550ada33ad4d4650e39145ae.bindPopup(popup_ef08e7cb7d521ab7df281d24b6777769)
+        ;
+
+        
+    
+    
+            var circle_marker_b1448dae35ae993cc65e41dd958e6a7e = L.circleMarker(
+                [40.70097, -73.99471],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4087166330582f563f35a1733df2bfe9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55b609b86dc4c839ad7a0e4a25b30156 = $(`<div id="html_55b609b86dc4c839ad7a0e4a25b30156" style="width: 100.0%; height: 100.0%;">Brooklyn Queens Expy, Brooklyn, NY<br>Accidents: 22<br>Avg Severity: 2.41</div>`)[0];
+                popup_4087166330582f563f35a1733df2bfe9.setContent(html_55b609b86dc4c839ad7a0e4a25b30156);
+            
+        
+
+        circle_marker_b1448dae35ae993cc65e41dd958e6a7e.bindPopup(popup_4087166330582f563f35a1733df2bfe9)
+        ;
+
+        
+    
+    
+            var circle_marker_4e1770b1a30bc07645e97129dfb93aa7 = L.circleMarker(
+                [41.77888, -71.42545],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_75c26928e09ef485522c9012c2535bc0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98575d9a1f9a433e96f8673b1aec99d1 = $(`<div id="html_98575d9a1f9a433e96f8673b1aec99d1" style="width: 100.0%; height: 100.0%;">I-95 N, Cranston, RI<br>Accidents: 22<br>Avg Severity: 2.09</div>`)[0];
+                popup_75c26928e09ef485522c9012c2535bc0.setContent(html_98575d9a1f9a433e96f8673b1aec99d1);
+            
+        
+
+        circle_marker_4e1770b1a30bc07645e97129dfb93aa7.bindPopup(popup_75c26928e09ef485522c9012c2535bc0)
+        ;
+
+        
+    
+    
+            var circle_marker_7e3d19e7a9da1e5ce2d776d10e328f34 = L.circleMarker(
+                [32.930440000000004, -96.75804],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_c6f23c5fe45f0016be71aff4055bda87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c72c6b3246a22633fa7ce05c982e9710 = $(`<div id="html_c72c6b3246a22633fa7ce05c982e9710" style="width: 100.0%; height: 100.0%;">US-75 S, Dallas, TX<br>Accidents: 22<br>Avg Severity: 2.41</div>`)[0];
+                popup_c6f23c5fe45f0016be71aff4055bda87.setContent(html_c72c6b3246a22633fa7ce05c982e9710);
+            
+        
+
+        circle_marker_7e3d19e7a9da1e5ce2d776d10e328f34.bindPopup(popup_c6f23c5fe45f0016be71aff4055bda87)
+        ;
+
+        
+    
+    
+            var circle_marker_e347ce4fc0ebeb0dd665f5bc87d4804b = L.circleMarker(
+                [29.72523, -95.46022],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e95e3c79144ded26a2e79348c6001e82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a55292473b125e665c26db6b74eb7dba = $(`<div id="html_a55292473b125e665c26db6b74eb7dba" style="width: 100.0%; height: 100.0%;">I-610 N, Houston, TX<br>Accidents: 22<br>Avg Severity: 2.59</div>`)[0];
+                popup_e95e3c79144ded26a2e79348c6001e82.setContent(html_a55292473b125e665c26db6b74eb7dba);
+            
+        
+
+        circle_marker_e347ce4fc0ebeb0dd665f5bc87d4804b.bindPopup(popup_e95e3c79144ded26a2e79348c6001e82)
+        ;
+
+        
+    
+    
+            var circle_marker_419a610a2b091563de0de56a0afac656 = L.circleMarker(
+                [25.9406, -80.19075],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_1e134c08d115f8fe2222b4bbb73a91a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_51c1591dbed06d4cb913935f978cafeb = $(`<div id="html_51c1591dbed06d4cb913935f978cafeb" style="width: 100.0%; height: 100.0%;">I-95 N, Miami, FL<br>Accidents: 22<br>Avg Severity: 2.73</div>`)[0];
+                popup_1e134c08d115f8fe2222b4bbb73a91a0.setContent(html_51c1591dbed06d4cb913935f978cafeb);
+            
+        
+
+        circle_marker_419a610a2b091563de0de56a0afac656.bindPopup(popup_1e134c08d115f8fe2222b4bbb73a91a0)
+        ;
+
+        
+    
+    
+            var circle_marker_dba66a51b86feefc04377f7aa54a95aa = L.circleMarker(
+                [40.59294000000001, -111.90219],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_a2b654d482118abfad9d0248d2783500 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_963e99389116ff062023d4c18743d51a = $(`<div id="html_963e99389116ff062023d4c18743d51a" style="width: 100.0%; height: 100.0%;">I-15 N, Sandy, UT<br>Accidents: 22<br>Avg Severity: 2.00</div>`)[0];
+                popup_a2b654d482118abfad9d0248d2783500.setContent(html_963e99389116ff062023d4c18743d51a);
+            
+        
+
+        circle_marker_dba66a51b86feefc04377f7aa54a95aa.bindPopup(popup_a2b654d482118abfad9d0248d2783500)
+        ;
+
+        
+    
+    
+            var circle_marker_c8df3df439ff0f0d32c34128952911fb = L.circleMarker(
+                [40.55018, -111.89602],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_3994fc876deefeee1c3c9b1dd4edb687 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d1798aaaf068a720a404ce73e2dc2ee = $(`<div id="html_4d1798aaaf068a720a404ce73e2dc2ee" style="width: 100.0%; height: 100.0%;">I-15 N, South Jordan, UT<br>Accidents: 22<br>Avg Severity: 2.00</div>`)[0];
+                popup_3994fc876deefeee1c3c9b1dd4edb687.setContent(html_4d1798aaaf068a720a404ce73e2dc2ee);
+            
+        
+
+        circle_marker_c8df3df439ff0f0d32c34128952911fb.bindPopup(popup_3994fc876deefeee1c3c9b1dd4edb687)
+        ;
+
+        
+    
+    
+            var circle_marker_6ddb4ec442779b0e40e24d829b1e137f = L.circleMarker(
+                [28.55253, -81.38238],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.098591549295774, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_1d4410968ca5981fdf5defa781ae5c13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6775ee1e5a66eeb78619b6db82bfe4e0 = $(`<div id="html_6775ee1e5a66eeb78619b6db82bfe4e0" style="width: 100.0%; height: 100.0%;">I-4 E, Orlando, FL<br>Accidents: 22<br>Avg Severity: 2.09</div>`)[0];
+                popup_1d4410968ca5981fdf5defa781ae5c13.setContent(html_6775ee1e5a66eeb78619b6db82bfe4e0);
+            
+        
+
+        circle_marker_6ddb4ec442779b0e40e24d829b1e137f.bindPopup(popup_1d4410968ca5981fdf5defa781ae5c13)
+        ;
+
+        
+    
+    
+            var circle_marker_08cf211e46e69767b77c9f8f19c53731 = L.circleMarker(
+                [40.60177, -74.06107],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_9ccffec7544c4e89c0feaddf2c115b26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_942f6122fd565f09e36815db0134d2b6 = $(`<div id="html_942f6122fd565f09e36815db0134d2b6" style="width: 100.0%; height: 100.0%;">I-278 E, Staten Island, NY<br>Accidents: 21<br>Avg Severity: 2.43</div>`)[0];
+                popup_9ccffec7544c4e89c0feaddf2c115b26.setContent(html_942f6122fd565f09e36815db0134d2b6);
+            
+        
+
+        circle_marker_08cf211e46e69767b77c9f8f19c53731.bindPopup(popup_9ccffec7544c4e89c0feaddf2c115b26)
+        ;
+
+        
+    
+    
+            var circle_marker_f44dd79921c0a985f5fd2149162d7868 = L.circleMarker(
+                [33.46216, -112.0236],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ce290a1f537fa09448aa9300eb129bb2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_297207a039796e2a6d7ae31e9d45bda2 = $(`<div id="html_297207a039796e2a6d7ae31e9d45bda2" style="width: 100.0%; height: 100.0%;">AZ-202 Loop W, Phoenix, AZ<br>Accidents: 21<br>Avg Severity: 2.48</div>`)[0];
+                popup_ce290a1f537fa09448aa9300eb129bb2.setContent(html_297207a039796e2a6d7ae31e9d45bda2);
+            
+        
+
+        circle_marker_f44dd79921c0a985f5fd2149162d7868.bindPopup(popup_ce290a1f537fa09448aa9300eb129bb2)
+        ;
+
+        
+    
+    
+            var circle_marker_53d8cf2bd1d746726205d90b443baf84 = L.circleMarker(
+                [34.11854, -117.8654],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_abc8bbbd4e307a4adc3c440cb9d4842f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be75dbea274d6ecb4da74948afd6ca11 = $(`<div id="html_be75dbea274d6ecb4da74948afd6ca11" style="width: 100.0%; height: 100.0%;">Foothill Fwy W, Glendora, CA<br>Accidents: 21<br>Avg Severity: 2.14</div>`)[0];
+                popup_abc8bbbd4e307a4adc3c440cb9d4842f.setContent(html_be75dbea274d6ecb4da74948afd6ca11);
+            
+        
+
+        circle_marker_53d8cf2bd1d746726205d90b443baf84.bindPopup(popup_abc8bbbd4e307a4adc3c440cb9d4842f)
+        ;
+
+        
+    
+    
+            var circle_marker_1f723c32e1260d073b6bd8647dd906a2 = L.circleMarker(
+                [25.8588, -80.20801999999998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_c0c1456f5ddc526571b1a02c951d639b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_43dcfa054b51f9e5c2daeb2c70f6bc01 = $(`<div id="html_43dcfa054b51f9e5c2daeb2c70f6bc01" style="width: 100.0%; height: 100.0%;">I-95 N, Miami, FL<br>Accidents: 21<br>Avg Severity: 2.33</div>`)[0];
+                popup_c0c1456f5ddc526571b1a02c951d639b.setContent(html_43dcfa054b51f9e5c2daeb2c70f6bc01);
+            
+        
+
+        circle_marker_1f723c32e1260d073b6bd8647dd906a2.bindPopup(popup_c0c1456f5ddc526571b1a02c951d639b)
+        ;
+
+        
+    
+    
+            var circle_marker_b1201c34efe099b5c0c50eed49b776cc = L.circleMarker(
+                [42.53772, -83.11634000000002],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_a3bca2110938959b220322abbd8db263 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e370aebce442033cb691815891b8c1f = $(`<div id="html_0e370aebce442033cb691815891b8c1f" style="width: 100.0%; height: 100.0%;">Chrysler Expy S, Troy, MI<br>Accidents: 21<br>Avg Severity: 2.14</div>`)[0];
+                popup_a3bca2110938959b220322abbd8db263.setContent(html_0e370aebce442033cb691815891b8c1f);
+            
+        
+
+        circle_marker_b1201c34efe099b5c0c50eed49b776cc.bindPopup(popup_a3bca2110938959b220322abbd8db263)
+        ;
+
+        
+    
+    
+            var circle_marker_9d5fec2a0224b0c4e4e13359dff9b6c1 = L.circleMarker(
+                [40.56329, -111.89898],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_e76f2ee44d617f4b508f7dd4d5f1d0bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4820b69427a4403e45a665c0d6b34a59 = $(`<div id="html_4820b69427a4403e45a665c0d6b34a59" style="width: 100.0%; height: 100.0%;">I-15 N, South Jordan, UT<br>Accidents: 21<br>Avg Severity: 2.05</div>`)[0];
+                popup_e76f2ee44d617f4b508f7dd4d5f1d0bf.setContent(html_4820b69427a4403e45a665c0d6b34a59);
+            
+        
+
+        circle_marker_9d5fec2a0224b0c4e4e13359dff9b6c1.bindPopup(popup_e76f2ee44d617f4b508f7dd4d5f1d0bf)
+        ;
+
+        
+    
+    
+            var circle_marker_73fdd2abc573dffb92eebbfd6797da4c = L.circleMarker(
+                [34.17667, -118.4683],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_540e03d9f8a173fd55a68d49a643bbbd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f44b53725b3b6639985b4cb48bb7a3c = $(`<div id="html_1f44b53725b3b6639985b4cb48bb7a3c" style="width: 100.0%; height: 100.0%;">San Diego Fwy S, Van Nuys, CA<br>Accidents: 21<br>Avg Severity: 2.19</div>`)[0];
+                popup_540e03d9f8a173fd55a68d49a643bbbd.setContent(html_1f44b53725b3b6639985b4cb48bb7a3c);
+            
+        
+
+        circle_marker_73fdd2abc573dffb92eebbfd6797da4c.bindPopup(popup_540e03d9f8a173fd55a68d49a643bbbd)
+        ;
+
+        
+    
+    
+            var circle_marker_dbc3c0cfd0f46dacec5da2b58d3c52d1 = L.circleMarker(
+                [45.52519, -122.66533],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ef9a91199ee4980d941c5ffae06cd71b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_102712a39e5976c69c6b060f0f4229cf = $(`<div id="html_102712a39e5976c69c6b060f0f4229cf" style="width: 100.0%; height: 100.0%;">I-5 N, Portland, OR<br>Accidents: 21<br>Avg Severity: 2.00</div>`)[0];
+                popup_ef9a91199ee4980d941c5ffae06cd71b.setContent(html_102712a39e5976c69c6b060f0f4229cf);
+            
+        
+
+        circle_marker_dbc3c0cfd0f46dacec5da2b58d3c52d1.bindPopup(popup_ef9a91199ee4980d941c5ffae06cd71b)
+        ;
+
+        
+    
+    
+            var circle_marker_93c6e6eebcb46a20babd42adeb7b053f = L.circleMarker(
+                [41.94327, -87.71621],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_27b797f5186bba1d6d9da56811d0006e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0dcc53e6f47cd993fd97966f28727f03 = $(`<div id="html_0dcc53e6f47cd993fd97966f28727f03" style="width: 100.0%; height: 100.0%;">I-94 W, Chicago, IL<br>Accidents: 21<br>Avg Severity: 2.71</div>`)[0];
+                popup_27b797f5186bba1d6d9da56811d0006e.setContent(html_0dcc53e6f47cd993fd97966f28727f03);
+            
+        
+
+        circle_marker_93c6e6eebcb46a20babd42adeb7b053f.bindPopup(popup_27b797f5186bba1d6d9da56811d0006e)
+        ;
+
+        
+    
+    
+            var circle_marker_21e525817b9744427716bd0144e0fe41 = L.circleMarker(
+                [33.94453, -84.51029],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_bcb5c288e655ce43f85a7ede5e824ccf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_373078e156b41a6078b8d543c010d671 = $(`<div id="html_373078e156b41a6078b8d543c010d671" style="width: 100.0%; height: 100.0%;">I-75 S, Marietta, GA<br>Accidents: 21<br>Avg Severity: 2.43</div>`)[0];
+                popup_bcb5c288e655ce43f85a7ede5e824ccf.setContent(html_373078e156b41a6078b8d543c010d671);
+            
+        
+
+        circle_marker_21e525817b9744427716bd0144e0fe41.bindPopup(popup_bcb5c288e655ce43f85a7ede5e824ccf)
+        ;
+
+        
+    
+    
+            var circle_marker_fb5a74a4afa7ffa8248d16394aeac919 = L.circleMarker(
+                [45.04537, -122.97522],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_a1dec0013f96ff4c6795ffc370780c60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df3bb2c1c1bf2ffef0b0e361602371c0 = $(`<div id="html_df3bb2c1c1bf2ffef0b0e361602371c0" style="width: 100.0%; height: 100.0%;">I-5 S, Salem, OR<br>Accidents: 21<br>Avg Severity: 2.05</div>`)[0];
+                popup_a1dec0013f96ff4c6795ffc370780c60.setContent(html_df3bb2c1c1bf2ffef0b0e361602371c0);
+            
+        
+
+        circle_marker_fb5a74a4afa7ffa8248d16394aeac919.bindPopup(popup_a1dec0013f96ff4c6795ffc370780c60)
+        ;
+
+        
+    
+    
+            var circle_marker_a9c8cf38241c2ae1e36871a3c9782ca6 = L.circleMarker(
+                [34.035340000000005, -118.32982],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_5896190f22bb3f66a2eb92e0634c4c01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f04a5716a4110f71d2e88a281ca21dc0 = $(`<div id="html_f04a5716a4110f71d2e88a281ca21dc0" style="width: 100.0%; height: 100.0%;">I-10 W, Los Angeles, CA<br>Accidents: 21<br>Avg Severity: 2.10</div>`)[0];
+                popup_5896190f22bb3f66a2eb92e0634c4c01.setContent(html_f04a5716a4110f71d2e88a281ca21dc0);
+            
+        
+
+        circle_marker_a9c8cf38241c2ae1e36871a3c9782ca6.bindPopup(popup_5896190f22bb3f66a2eb92e0634c4c01)
+        ;
+
+        
+    
+    
+            var circle_marker_c92b64f349b69a6ae06baeeed71c03a0 = L.circleMarker(
+                [39.74984, -105.01722],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_403049a2e405799cc15aa90b998ef568 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ede4f17094f1fd5cc161bdb9a0ee25a1 = $(`<div id="html_ede4f17094f1fd5cc161bdb9a0ee25a1" style="width: 100.0%; height: 100.0%;">US-87 N, Denver, CO<br>Accidents: 21<br>Avg Severity: 3.00</div>`)[0];
+                popup_403049a2e405799cc15aa90b998ef568.setContent(html_ede4f17094f1fd5cc161bdb9a0ee25a1);
+            
+        
+
+        circle_marker_c92b64f349b69a6ae06baeeed71c03a0.bindPopup(popup_403049a2e405799cc15aa90b998ef568)
+        ;
+
+        
+    
+    
+            var circle_marker_a72e0072d3875a49ce7570755b3a32b3 = L.circleMarker(
+                [40.602837, -111.904231],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4a4989f8cf25308fe94cbe4f86f780ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cbb22e1c8388940ef1cf5e9acb68919 = $(`<div id="html_5cbb22e1c8388940ef1cf5e9acb68919" style="width: 100.0%; height: 100.0%;">I-15 N, Midvale, UT<br>Accidents: 21<br>Avg Severity: 2.10</div>`)[0];
+                popup_4a4989f8cf25308fe94cbe4f86f780ca.setContent(html_5cbb22e1c8388940ef1cf5e9acb68919);
+            
+        
+
+        circle_marker_a72e0072d3875a49ce7570755b3a32b3.bindPopup(popup_4a4989f8cf25308fe94cbe4f86f780ca)
+        ;
+
+        
+    
+    
+            var circle_marker_da50896857442bffd47f52a56e2a19dc = L.circleMarker(
+                [25.94061, -80.19046],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_d5fe374123048decb864617f6192adcd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e5acbcf8c191650eabb69abbe89ecb4 = $(`<div id="html_9e5acbcf8c191650eabb69abbe89ecb4" style="width: 100.0%; height: 100.0%;">I-95 N, Miami, FL<br>Accidents: 21<br>Avg Severity: 2.43</div>`)[0];
+                popup_d5fe374123048decb864617f6192adcd.setContent(html_9e5acbcf8c191650eabb69abbe89ecb4);
+            
+        
+
+        circle_marker_da50896857442bffd47f52a56e2a19dc.bindPopup(popup_d5fe374123048decb864617f6192adcd)
+        ;
+
+        
+    
+    
+            var circle_marker_af4c76833dc6319ce987f22954086533 = L.circleMarker(
+                [25.83548, -80.20618],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_b2433708f0c58da48c974e344d0cd8e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9bb2af83ba9223f49e3fbc108b7e463 = $(`<div id="html_b9bb2af83ba9223f49e3fbc108b7e463" style="width: 100.0%; height: 100.0%;">I-95 S, Miami, FL<br>Accidents: 21<br>Avg Severity: 2.33</div>`)[0];
+                popup_b2433708f0c58da48c974e344d0cd8e0.setContent(html_b9bb2af83ba9223f49e3fbc108b7e463);
+            
+        
+
+        circle_marker_af4c76833dc6319ce987f22954086533.bindPopup(popup_b2433708f0c58da48c974e344d0cd8e0)
+        ;
+
+        
+    
+    
+            var circle_marker_502676ea73ecd2b76a04dc1a1e4a3ed9 = L.circleMarker(
+                [45.016341, -122.99043],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_465110ba5067f3af3cbd251928b08e5d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f313e437f45189a6d62418586be9ac5 = $(`<div id="html_3f313e437f45189a6d62418586be9ac5" style="width: 100.0%; height: 100.0%;">I-5 N, Salem, OR<br>Accidents: 21<br>Avg Severity: 2.00</div>`)[0];
+                popup_465110ba5067f3af3cbd251928b08e5d.setContent(html_3f313e437f45189a6d62418586be9ac5);
+            
+        
+
+        circle_marker_502676ea73ecd2b76a04dc1a1e4a3ed9.bindPopup(popup_465110ba5067f3af3cbd251928b08e5d)
+        ;
+
+        
+    
+    
+            var circle_marker_a3a846a00ca5456c186da02b8a4fd749 = L.circleMarker(
+                [25.89281, -80.20962],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_f3a4972fca3ac553bf0312fe68dafdbb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dddc364cb3753dd07a1c57f0f85a76c1 = $(`<div id="html_dddc364cb3753dd07a1c57f0f85a76c1" style="width: 100.0%; height: 100.0%;">I-95 S, Miami, FL<br>Accidents: 21<br>Avg Severity: 2.71</div>`)[0];
+                popup_f3a4972fca3ac553bf0312fe68dafdbb.setContent(html_dddc364cb3753dd07a1c57f0f85a76c1);
+            
+        
+
+        circle_marker_a3a846a00ca5456c186da02b8a4fd749.bindPopup(popup_f3a4972fca3ac553bf0312fe68dafdbb)
+        ;
+
+        
+    
+    
+            var circle_marker_69188f58d30220905cb547cb69a600bc = L.circleMarker(
+                [40.65485, -111.90185],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_f6c1c48b4c0eabf523859015e2adb80a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb23717b9a5e5cb26cc61fc97496bff4 = $(`<div id="html_bb23717b9a5e5cb26cc61fc97496bff4" style="width: 100.0%; height: 100.0%;">I-15 S, Salt Lake City, UT<br>Accidents: 21<br>Avg Severity: 2.05</div>`)[0];
+                popup_f6c1c48b4c0eabf523859015e2adb80a.setContent(html_bb23717b9a5e5cb26cc61fc97496bff4);
+            
+        
+
+        circle_marker_69188f58d30220905cb547cb69a600bc.bindPopup(popup_f6c1c48b4c0eabf523859015e2adb80a)
+        ;
+
+        
+    
+    
+            var circle_marker_56c42ae1b253c65b5870d8ae21ce33d1 = L.circleMarker(
+                [33.87654000000001, -118.10733],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.95774647887324, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_a74463eee2ee64513c03b59494df9864 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9085ee7d1b47327b279afe810ae12dcc = $(`<div id="html_9085ee7d1b47327b279afe810ae12dcc" style="width: 100.0%; height: 100.0%;">Artesia Fwy E, Cerritos, CA<br>Accidents: 21<br>Avg Severity: 2.10</div>`)[0];
+                popup_a74463eee2ee64513c03b59494df9864.setContent(html_9085ee7d1b47327b279afe810ae12dcc);
+            
+        
+
+        circle_marker_56c42ae1b253c65b5870d8ae21ce33d1.bindPopup(popup_a74463eee2ee64513c03b59494df9864)
+        ;
+
+        
+    
+    
+            var circle_marker_f24c1904437b5ddd2e8020cf5707b759 = L.circleMarker(
+                [41.85811, -71.40483],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_d7c905b9e38b63f52688d8f490440d2b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb8cd357683dce9689d05e84dd19a729 = $(`<div id="html_eb8cd357683dce9689d05e84dd19a729" style="width: 100.0%; height: 100.0%;">I-95 S, Pawtucket, RI<br>Accidents: 20<br>Avg Severity: 2.20</div>`)[0];
+                popup_d7c905b9e38b63f52688d8f490440d2b.setContent(html_eb8cd357683dce9689d05e84dd19a729);
+            
+        
+
+        circle_marker_f24c1904437b5ddd2e8020cf5707b759.bindPopup(popup_d7c905b9e38b63f52688d8f490440d2b)
+        ;
+
+        
+    
+    
+            var circle_marker_2ed8ae23f1d70ba401471f720d0aa0e3 = L.circleMarker(
+                [40.68258, -73.66615],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_ff3ca67650f9af2e6b7e8f885454c766 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec6c3bc5ffe12477d4445fc70d9aacf1 = $(`<div id="html_ec6c3bc5ffe12477d4445fc70d9aacf1" style="width: 100.0%; height: 100.0%;">Southern State Pkwy E, Malverne, NY<br>Accidents: 20<br>Avg Severity: 2.30</div>`)[0];
+                popup_ff3ca67650f9af2e6b7e8f885454c766.setContent(html_ec6c3bc5ffe12477d4445fc70d9aacf1);
+            
+        
+
+        circle_marker_2ed8ae23f1d70ba401471f720d0aa0e3.bindPopup(popup_ff3ca67650f9af2e6b7e8f885454c766)
+        ;
+
+        
+    
+    
+            var circle_marker_0120d8bea4f8fc4a6f9f5060656bc29a = L.circleMarker(
+                [44.94543, -122.99015],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_48d5602ccab31268e446ca524c4ddf19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a53abc0887c72e3fa67d3e479bc88590 = $(`<div id="html_a53abc0887c72e3fa67d3e479bc88590" style="width: 100.0%; height: 100.0%;">I-5 N, Salem, OR<br>Accidents: 20<br>Avg Severity: 2.00</div>`)[0];
+                popup_48d5602ccab31268e446ca524c4ddf19.setContent(html_a53abc0887c72e3fa67d3e479bc88590);
+            
+        
+
+        circle_marker_0120d8bea4f8fc4a6f9f5060656bc29a.bindPopup(popup_48d5602ccab31268e446ca524c4ddf19)
+        ;
+
+        
+    
+    
+            var circle_marker_f3ee88c3bc1bbbf073c7cc952da8fdb7 = L.circleMarker(
+                [45.07311, -122.95955],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_9cb69177e68c596a219437b8de0b6b7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fe69dcf03cd362344e69eb4886d7b6c = $(`<div id="html_3fe69dcf03cd362344e69eb4886d7b6c" style="width: 100.0%; height: 100.0%;">I-5 N, Salem, OR<br>Accidents: 20<br>Avg Severity: 2.00</div>`)[0];
+                popup_9cb69177e68c596a219437b8de0b6b7c.setContent(html_3fe69dcf03cd362344e69eb4886d7b6c);
+            
+        
+
+        circle_marker_f3ee88c3bc1bbbf073c7cc952da8fdb7.bindPopup(popup_9cb69177e68c596a219437b8de0b6b7c)
+        ;
+
+        
+    
+    
+            var circle_marker_c03841ff429265f186aa95072ea97164 = L.circleMarker(
+                [32.7945, -96.81459],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_b72268d588e66d9cb7c0525c2328bba6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d82744a637882bc4b5e34f1e0add077 = $(`<div id="html_0d82744a637882bc4b5e34f1e0add077" style="width: 100.0%; height: 100.0%;">Stemmons Fwy N, Dallas, TX<br>Accidents: 20<br>Avg Severity: 2.55</div>`)[0];
+                popup_b72268d588e66d9cb7c0525c2328bba6.setContent(html_0d82744a637882bc4b5e34f1e0add077);
+            
+        
+
+        circle_marker_c03841ff429265f186aa95072ea97164.bindPopup(popup_b72268d588e66d9cb7c0525c2328bba6)
+        ;
+
+        
+    
+    
+            var circle_marker_ddf3e1b57aaaaad83a2305f2755ae813 = L.circleMarker(
+                [41.85757, -87.64439],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_24befc523ac5b28265da4f7db31fa0a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70c6c93c870c7c820f12e92529623394 = $(`<div id="html_70c6c93c870c7c820f12e92529623394" style="width: 100.0%; height: 100.0%;">I-90 E, Chicago, IL<br>Accidents: 20<br>Avg Severity: 2.85</div>`)[0];
+                popup_24befc523ac5b28265da4f7db31fa0a8.setContent(html_70c6c93c870c7c820f12e92529623394);
+            
+        
+
+        circle_marker_ddf3e1b57aaaaad83a2305f2755ae813.bindPopup(popup_24befc523ac5b28265da4f7db31fa0a8)
+        ;
+
+        
+    
+    
+            var circle_marker_0545234e612c16fb1460da573388e5b0 = L.circleMarker(
+                [34.1629, -118.47212],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_75521fb0e06bae55fb75420d4d4074e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9635b56b49aedb1167f0f07fb0c9b97 = $(`<div id="html_d9635b56b49aedb1167f0f07fb0c9b97" style="width: 100.0%; height: 100.0%;">US-101 S, Sherman Oaks, CA<br>Accidents: 20<br>Avg Severity: 2.25</div>`)[0];
+                popup_75521fb0e06bae55fb75420d4d4074e0.setContent(html_d9635b56b49aedb1167f0f07fb0c9b97);
+            
+        
+
+        circle_marker_0545234e612c16fb1460da573388e5b0.bindPopup(popup_75521fb0e06bae55fb75420d4d4074e0)
+        ;
+
+        
+    
+    
+            var circle_marker_d05d9aa6c0d6bb72b4ecb40bd37a48fe = L.circleMarker(
+                [26.22525, -80.13627],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_527ac0647441d0407b3af47a85bc81cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad29c659f090fb1f6409cabc376ff970 = $(`<div id="html_ad29c659f090fb1f6409cabc376ff970" style="width: 100.0%; height: 100.0%;">I-95 N, Pompano Beach, FL<br>Accidents: 20<br>Avg Severity: 2.50</div>`)[0];
+                popup_527ac0647441d0407b3af47a85bc81cc.setContent(html_ad29c659f090fb1f6409cabc376ff970);
+            
+        
+
+        circle_marker_d05d9aa6c0d6bb72b4ecb40bd37a48fe.bindPopup(popup_527ac0647441d0407b3af47a85bc81cc)
+        ;
+
+        
+    
+    
+            var circle_marker_4158f33044ffee7408bea541ba12e462 = L.circleMarker(
+                [28.659340000000004, -81.38843],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_3843b306cad77865716c5f7a4439876f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12d34d7c44eec5b6190204a56223d211 = $(`<div id="html_12d34d7c44eec5b6190204a56223d211" style="width: 100.0%; height: 100.0%;">I-4 E, Altamonte Springs, FL<br>Accidents: 20<br>Avg Severity: 2.25</div>`)[0];
+                popup_3843b306cad77865716c5f7a4439876f.setContent(html_12d34d7c44eec5b6190204a56223d211);
+            
+        
+
+        circle_marker_4158f33044ffee7408bea541ba12e462.bindPopup(popup_3843b306cad77865716c5f7a4439876f)
+        ;
+
+        
+    
+    
+            var circle_marker_ca8fa489dd05da2d24c4ab59f1f3136e = L.circleMarker(
+                [42.94675, -85.67545],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_f7b2d7e8ecf77dc4dada0f545fd67bfe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2648e461dedd4cd0f2f1521926f1f4d3 = $(`<div id="html_2648e461dedd4cd0f2f1521926f1f4d3" style="width: 100.0%; height: 100.0%;">US-131 N, Grand Rapids, MI<br>Accidents: 20<br>Avg Severity: 2.25</div>`)[0];
+                popup_f7b2d7e8ecf77dc4dada0f545fd67bfe.setContent(html_2648e461dedd4cd0f2f1521926f1f4d3);
+            
+        
+
+        circle_marker_ca8fa489dd05da2d24c4ab59f1f3136e.bindPopup(popup_f7b2d7e8ecf77dc4dada0f545fd67bfe)
+        ;
+
+        
+    
+    
+            var circle_marker_01a691f8a08a467b097513c21ec53a6a = L.circleMarker(
+                [34.06446, -118.00388],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_4bcf2182831a369187480952ea4bbd1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3fa29751237b7479fbdab9148b6539c = $(`<div id="html_a3fa29751237b7479fbdab9148b6539c" style="width: 100.0%; height: 100.0%;">I-10 E, Baldwin Park, CA<br>Accidents: 20<br>Avg Severity: 2.30</div>`)[0];
+                popup_4bcf2182831a369187480952ea4bbd1b.setContent(html_a3fa29751237b7479fbdab9148b6539c);
+            
+        
+
+        circle_marker_01a691f8a08a467b097513c21ec53a6a.bindPopup(popup_4bcf2182831a369187480952ea4bbd1b)
+        ;
+
+        
+    
+    
+            var circle_marker_d6779c24138be1ed3c2fc691fcd4aa29 = L.circleMarker(
+                [39.00985, -94.69381],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.816901408450704, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_36b6dfe7194b1f62a1bce4423540497c);
+        
+    
+        var popup_74c52e95839e876f6ca9b6b77b5ee276 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7cd145de828aa3eae8f4669e60b936a = $(`<div id="html_a7cd145de828aa3eae8f4669e60b936a" style="width: 100.0%; height: 100.0%;">US-169 S, Shawnee, KS<br>Accidents: 20<br>Avg Severity: 2.20</div>`)[0];
+                popup_74c52e95839e876f6ca9b6b77b5ee276.setContent(html_a7cd145de828aa3eae8f4669e60b936a);
+            
+        
+
+        circle_marker_d6779c24138be1ed3c2fc691fcd4aa29.bindPopup(popup_74c52e95839e876f6ca9b6b77b5ee276)
+        ;
+
+        
+    
+    
+            marker_cluster_36b6dfe7194b1f62a1bce4423540497c.addTo(map_d71a94982e20cb72c054bce5dde234b6);
+        
+</script>
+</html>

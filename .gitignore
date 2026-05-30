@@ -1,0 +1,8 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# The source CSV is 2.8 GB. Keep it local and document how to place it.
+data/accidents.csv
